@@ -1,6 +1,6 @@
 # monkeyC-design-skill
 
-A [Claude Code](https://claude.com/claude-code) skill that upgrades the graphics and UI of Garmin Connect IQ (Monkey C) screens. Vector drawing only, no image assets.
+A [Claude Code](https://claude.com/claude-code) skill for the UI and graphics of Garmin Connect IQ (Monkey C) screens: menus, navigation, button and touch input, and drawing. Vector drawing only, no image assets.
 
 | Solitaire | 15 Puzzle | Pong |
 |---|---|---|
@@ -12,11 +12,11 @@ A [Claude Code](https://claude.com/claude-code) skill that upgrades the graphics
 
 ## Use
 
-Ask Claude Code something like "make this game screen look better", or run `/monkeyc-design`.
+Ask Claude Code something like "make this game screen look better" or "add a settings menu", or run `/monkeyc-design`.
 
 ## Contents
 
-- `SKILL.md`: workflow, design recipes and platform rules
+- `SKILL.md`: workflow, UI rules, design recipes and platform rules
 - `references/DesignKit.mc`: ready-to-copy drawing functions
 - `scripts/screenshot.ps1`: captures the simulator window (Windows)
 
